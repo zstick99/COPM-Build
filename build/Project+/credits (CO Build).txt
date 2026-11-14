@@ -38,6 +38,9 @@ edited fitfighter.pacs: Marth, Fox
 -LUIGI-
 40 - E-Gadd Luigi by Sylv, RapM
 
+-PEACH-
+21 - Black and red Fire Flower Peach: textures from MarioDox's Peach Set, combination by Zee
+
 -BOWSER-
 11 - Bitterbub Bowser by Zee
 25 - Scion Bowser by FingerStripes
@@ -88,6 +91,7 @@ edited fitfighter.pacs: Marth, Fox
 42 - Star Pit (green) by SJS, Star, ilikepizza107
 
 -ZERO SUIT SAMUS-
+07 - Smash 4 ZSS (green) by MarioDox
 40 - 3C Cadet ZSS by ThePizzaDog, VirtualBeef, Layell, and MaybeGreg
 41 - 3C Cadet ZSS (red)
 42 - 3C Cadet ZSS (blue)
