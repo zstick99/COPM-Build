@@ -86,3 +86,6 @@ Character Skins
 
 -Pit-
 40 - Meecrobs Pit by ilikepizza107
+50 - Phosphora Pit by SJS, Star, ilikepizza107
+51 - Phosphora Pit (red)
+52 - Phosphora Pit (green)
