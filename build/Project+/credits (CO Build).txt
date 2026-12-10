@@ -1,7 +1,10 @@
+#######################################
 Character Skins
+#######################################
 
 -Mario-
 07 - Doop Mario by Zee
+08 - Synthwave Mario by SirGimmick
 
 -DK-
 06 - CoJoe DK by zee
