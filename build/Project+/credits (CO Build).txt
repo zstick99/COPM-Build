@@ -18,9 +18,10 @@ Character Skins
 40 - Triforce Trampstamp Yoshi by Zee and ilikepizza107, render pose from T+
 
 -Kirby-
+25 - influenza Kirby by influenza
 40 - Lovely Kirby by Zee, render pose by Joker
-41 - Lovely Kirby (blue) by Zee, render pose by Joker
-42 - Lovely Kirby (green) by Zee, render pose by Joker
+41 - Lovely Kirby (blue)
+42 - Lovely Kirby (green)
 43 - w0mp Kirby by Zee, render pose by Joker
 
 -Fox-
@@ -30,6 +31,7 @@ Character Skins
 43 - James McCloud (green)
 44 - James McCloud (black)
 46 - James McCloud (purple)
+47 - influenza Fox by influenza
 45 - Artemis Fox by ilikepizza107
 
 -Pikachu-
@@ -38,6 +40,7 @@ Character Skins
 40 - E-Gadd Luigi by Sylv, RapM
 
 -Captain Falcon-
+07 - influenza Falcon by influenza
 
 -Ness-
 
@@ -57,7 +60,7 @@ Character Skins
 26 - maka ICs by influenza
 
 -Marth-
-34 - Jenny Marth by Zee
+37 - Jenny Marth by Zee
 35 - Broncos Marth by Soully, with credit to ilikepizza107
 36 - Polear Marth by Zee
 40 - Artemis Marth by ilikepizza107, render scene by Tyle
@@ -128,6 +131,7 @@ Character Skins
 -Lucario-
 09 - rose cat Lucario by Zee
 10 - maka Lucario by maka
+25 - influenza Lucario by influenza
 40 - Mega Lucario by KingJigglypuff, renders by hulkalex
 41 - Mega Lucario (red)
 42 - Mega Lucario (green)
@@ -135,6 +139,7 @@ Character Skins
 44 - Valnoir Lucario by Zee
 
 -Ike-
+24 - influenza Ike by influenza
 40 - Zee Ike by Zee, renders by Layell
 
 -R.O.B.-
@@ -150,6 +155,7 @@ Character Skins
 
 -Snake-
 08 - Zee Snake by Zee
+25 - influenza Snake by influenza
 
 -Sonic-
 
