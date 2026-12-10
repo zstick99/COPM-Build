@@ -95,3 +95,10 @@ Character Skins
 40 - 3C Cadet ZSS by ThePizzaDog, VirtualBeef, Layell, and MaybeGreg
 41 - 3C Cadet ZSS (red)
 42 - 3C Cadet ZSS (blue)
+
+-Olimar-
+40 - Chef Olimar by Guttey
+41 - Chef Olimar (red)
+42 - Chef Olimar (blue)
+43 - Chef Olimar (green)
+44 - Joey Frogimar by ilikepizza107
