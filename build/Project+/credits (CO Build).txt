@@ -105,3 +105,7 @@ Character Skins
 
 -Lucas-
 26 - indisposed Lucas by Zee
+40 - Chimera Lucas by ShinF, Mach 7, and the Brawl Minus Dev Team, renders by Cahalan
+41 - Chimera Lucas (blue)
+42 - Chimera Lucas (green)
+43 - Chimera Lucas (brown)
