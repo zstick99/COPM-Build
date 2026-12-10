@@ -16,3 +16,8 @@ Character Skins
 
 -Yoshi-
 40 - Triforce Trampstamp Yoshi by Zee and ilikepizza107, render pose from T+
+
+-Kirby-
+40 - Lovely Kirby by Zee, render pose by Joker
+41 - Lovely Kirby (blue) by Zee, render pose by Joker
+42 - Lovely Kirby (green) by Zee, render pose by Joker
