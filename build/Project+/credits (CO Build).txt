@@ -24,4 +24,10 @@ Character Skins
 43 - w0mp Kirby by Zee, render pose by Joker
 
 -Fox-
+40 - James McCloud by bizzozeron, recolors by mawwwk
+41 - James McCloud (red)
+42 - James McCloud (blue)
+43 - James McCloud (green)
+44 - James McCloud (black)
+46 - James McCloud (purple)
 45 - Artemis Fox by ilikepizza107
