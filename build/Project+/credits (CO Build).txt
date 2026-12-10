@@ -169,3 +169,29 @@ Character Skins
 -Knuckles-
 04 - Hamyojo Knux by Autumn
 05 - Samantha Trans Knux by DHS7
+
+#######################################
+Stages
+#######################################
+
+-Battlefield-
+Base - Daytime Battlefield by ilikepizza107
+
+-Luigi's Mansion-
+Base - Fox Mansion by ilikepizza107
+Z - Delfino Secret LM by mawwwk
+
+-Temple of Time-
+Base - Purple ToT by Zee
+
+-Frigate Husk-
+Base - Wario's Gold Mine by Zee, original stage by Electropolitan, Hyrule Meadows by Motobug and mawwwk
+L - Onion Ocean by Star (Australia)
+Z - Hyrule Meadows by Motobug and mawwwk
+
+-Smashville-
+Base - Base - Gardenville by Red98, with updates by ilikepizza107, CO Balloon by Zee
+
+-Green Hill Zone-
+L - Frontier Village by NNBEF
+R - Seaside Hill Zone by NNBEF
