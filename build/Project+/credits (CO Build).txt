@@ -147,3 +147,7 @@ Character Skins
 
 -Wolf-
 06 - Saiyan armor Wolf (SpookyJ) by Zee
+
+-Snake-
+08 - Zee Snake by Zee
+
