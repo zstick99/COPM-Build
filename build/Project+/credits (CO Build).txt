@@ -59,3 +59,5 @@ Character Skins
 -Marth-
 34 - Jenny Marth by Zee
 35 - Broncos Marth by Soully, with credit to ilikepizza107
+36 - Polear Marth by Zee
+40 - Artemis Marth by ilikepizza107, render scene by Tyle
