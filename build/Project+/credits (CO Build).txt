@@ -89,3 +89,9 @@ Character Skins
 50 - Phosphora Pit by SJS, Star, ilikepizza107
 51 - Phosphora Pit (red)
 52 - Phosphora Pit (green)
+
+-Zero Suit Samus-
+07 - Smash 4 ZSS (green) by MarioDox
+40 - 3C Cadet ZSS by ThePizzaDog, VirtualBeef, Layell, and MaybeGreg
+41 - 3C Cadet ZSS (red)
+42 - 3C Cadet ZSS (blue)
