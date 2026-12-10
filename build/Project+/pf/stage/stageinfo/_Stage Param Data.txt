@@ -802,17 +802,17 @@ Fourside_Z.param
 ################
 Frigate_Husk.param
 
-	STGFRIGATEHUSK.pac
+	STGFRIGATEHUSK_FH_GOLDMINE.pac
 	st_final.rel
-	Frigate_Orpheon.tlst
+	Wario_Gold_Mine.tlst
 	SFX / GFX: 0x0056 / 0x0032
 
 ################
 Frigate_Husk_L.param
 
-	STGFRIGATEHUSK_L_ORPHEON.pac
-	st_orpheon.rel
-	Frigate_Orpheon.tlst
+	STGFRIGATEHUSK_L_FH_ONIONOCEAN.pac
+	st_final.rel
+	Onion_Ocean.tlst
 	SFX / GFX: 0x0056 / 0x0032
 
 ################
@@ -824,7 +824,7 @@ Frigate_Husk_ML_00.param
 	SFX / GFX: 0x0056 / 0x0032
 
 ################
-Frigate_Husk_R.param
+Frigate_Husk_MR_00.param
 
 	STGFRIGATEHUSK_R_FH_PHENDRANA.pac
 	st_phendrana.rel
@@ -832,12 +832,20 @@ Frigate_Husk_R.param
 	SFX / GFX: 0x0053 / 0x0032
 
 ################
-Frigate_Husk_Z.param
+Frigate_Husk_R.param
 
-	STGFRIGATEHUSK_Z_FH_DROWNED.pac
+	STGFRIGATEHUSK.pac
 	st_final.rel
 	Frigate_Orpheon.tlst
-	SFX / GFX: 0x013D / 0x005E
+	SFX / GFX: 0x0056 / 0x0032
+
+################
+Frigate_Husk_Z.param
+
+	STGFRIGATEHUSK_Z_FH_MEADOW.pac
+	st_final.rel
+	Hyrule_Castle.tlst
+	SFX / GFX: 0x0056 / 0x0032
 
 ################
 Golden_Temple.param
@@ -879,9 +887,9 @@ Green_Hill_Zone.param
 ################
 Green_Hill_Zone_L.param
 
-	STGGREENHILLZONE_L_BRAWL.pac
-	st_greenhill_act2.rel
-	Green_Hill_Zone_Brawl.tlst
+	STGGREENHILLZONE_L_GHZ_FRONTIER.pac
+	st_greenhill_ht.rel
+	Green_Hill_Zone.tlst
 	SFX / GFX: 0x0066 / 0x0054
 
 ################
@@ -903,9 +911,9 @@ Green_Hill_Zone_MR_00.param
 ################
 Green_Hill_Zone_R.param
 
-	STGGREENHILLZONE_R_GHZ_MARBLEZONE.pac
+	STGGREENHILLZONE_R_GHZ_SEASIDE.pac
 	st_greenhill_ht.rel
-	Marble_Zone.tlst
+	Green_Hill_Zone.tlst
 	SFX / GFX: 0x0066 / 0x0054
 
 ################
@@ -1174,7 +1182,7 @@ Kongo_Jungle_Z.param
 ################
 Luigis_Mansion.param
 
-	STGLUIGISMANSION.pac
+	STGLUIGISMANSION_LM_FOX.pac
 	st_final.rel
 	Luigis_Mansion.tlst
 	SFX / GFX: 0x004E / 0x0035
@@ -1182,9 +1190,10 @@ Luigis_Mansion.param
 ################
 Luigis_Mansion_L.param
 
-	STGLUIGISMANSION_L_KINGBOOILLUSION.pac
+	STGLUIGISMANSION.pac
 	st_final.rel
 	Luigis_Mansion.tlst
+	SFX / GFX: 0x004E / 0x0035
 
 ################
 Luigis_Mansion_R.param
@@ -1196,10 +1205,9 @@ Luigis_Mansion_R.param
 ################
 Luigis_Mansion_Z.param
 
-	STGLUIGISMANSION_Z_BRAWL.pac
-	st_mansion.rel
-	Luigis_Mansion.tlst
-	SFX / GFX: 0x004E / 0x0035
+	STGLUIGISMANSION_Z_LM_DELFINO.pac
+	st_final.rel
+	Delfino_Secret.tlst
 
 ################
 Lylat_Cruise.param
@@ -1639,7 +1647,7 @@ Planet_Zebes_Z.param
 ################
 Pokemon_Stadium_2.param
 
-	STGPOKEMONSTADIUM.pac
+	STGPOKEMONSTADIUM_PS2_COLORADO.pac
 	st_stadium_static.rel
 	Pokemon_Stadium_2.tlst
 	SFX / GFX: 0x0059 / 0x0045
@@ -1648,10 +1656,11 @@ Pokemon_Stadium_2.param
 ################
 Pokemon_Stadium_2_L.param
 
-	STGPOKEMONSTADIUM_L_TRANSFORMING.pac
-	st_stadium.rel
-	Pokemon_Stadium_2_Brawl.tlst
+	STGPOKEMONSTADIUM.pac
+	st_stadium_static.rel
+	Pokemon_Stadium_2.tlst
 	SFX / GFX: 0x0059 / 0x0045
+	MemoryAllocation: 0x209767 (2135911 bytes)
 
 ################
 Pokemon_Stadium_2_ML_00.param
@@ -1982,14 +1991,14 @@ Sky_Sanctuary_Z.param
 Smashville.param
 
 	[Substages / Normal]
-	- STGSMASHVILLE_00_MORNING.pac
-	- STGSMASHVILLE_01_NOON.pac
-	- STGSMASHVILLE_02_DUSK.pac
-	- STGSMASHVILLE_03_NIGHT.pac
-	- STGSMASHVILLE_03_NIGHT.pac
-	- STGSMASHVILLE_03_NIGHT.pac
-	- STGSMASHVILLE_04_MIDNIGHT.pac
-	- STGSMASHVILLE_04_MIDNIGHT.pac
+	- STGSMASHVILLE_SV_GARDEN_00_MORNING.pac
+	- STGSMASHVILLE_SV_GARDEN_01_NOON.pac
+	- STGSMASHVILLE_SV_GARDEN_02_DUSK.pac
+	- STGSMASHVILLE_SV_GARDEN_03_NIGHT.pac
+	- STGSMASHVILLE_SV_GARDEN_03_NIGHT.pac
+	- STGSMASHVILLE_SV_GARDEN_03_NIGHT.pac
+	- STGSMASHVILLE_SV_GARDEN_04_MIDNIGHT.pac
+	- STGSMASHVILLE_SV_GARDEN_04_MIDNIGHT.pac
 
 	st_smashville_ht.rel
 	Smashville.tlst
@@ -2079,9 +2088,9 @@ Smashville_MR_08.param
 ################
 Smashville_R.param
 
-	STGSMASHVILLE_R_SV_BEACH.pac
+	STGGOLDENTEMPLE_R_SV_GOLDEN.pac
 	st_smashville_ht.rel
-	Smashville_Tropical.tlst
+	Bananaville.tlst
 	SFX / GFX: 0x0064 / 0x0032
 
 ################
@@ -2172,17 +2181,18 @@ Subspace_Z.param
 ################
 Temple_of_Time.param
 
-	STGTEMPLEOFTIME.pac
-	st_final.rel
+	STGTEMPLEOFTIME_TOT_TBMHC.pac
+	st_templeoftime.rel
 	Temple_of_Time.tlst
+	SFX / GFX: 0x005F / 0x0032
 
 ################
 Temple_of_Time_L.param
 
-	STGTEMPLEOFTIME_L_ELDINPLATFORMS.pac
-	st_oldin_platforms.rel
-	Bridge_of_Eldin.tlst
-	SFX / GFX: 0x005C / 0x0032
+	STGTEMPLEOFTIME_R_TOT_OOT.pac
+	st_templeoftime.rel
+	Temple_of_Time.tlst
+	SFX / GFX: 0x005F / 0x0032
 
 ################
 Temple_of_Time_ML_00.param
@@ -2194,18 +2204,19 @@ Temple_of_Time_ML_00.param
 ################
 Temple_of_Time_R.param
 
-	STGTEMPLEOFTIME_R_TOT_OOT.pac
-	st_templeoftime.rel
-	Temple_of_Time_OoT.tlst
-	SFX / GFX: 0x005F / 0x0032
+	STGTEMPLEOFTIME.pac
+	st_final.rel
+	Temple_of_Time.tlst
 
 ################
 Temple_of_Time_Z.param
 
-	STGTEMPLEOFTIME_Z_BRIDGEOFELDIN.pac
-	st_oldin.rel
-	Bridge_of_Eldin.tlst
-	SFX / GFX: 0x0054 / 0x0064
+	[Substages / RandomVariance]
+	- STGTEMPLEOFTIME_Z_TOT_PICTOCHAT_00.pac
+	- STGTEMPLEOFTIME_Z_TOT_PICTOCHAT_01.pac
+
+	st_pictsimple.rel
+	PictoChat.tlst
 
 ################
 Training.param

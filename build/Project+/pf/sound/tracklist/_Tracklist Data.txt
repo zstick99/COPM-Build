@@ -1,53 +1,62 @@
 ################
-Battlefield.tlst - 11 tracks
+Bananaville.tlst - 1 track
 
-	Battlefield (Brawl)
-	X04.brstm (0x26FC)
+	yung brownie. - Bramble Blast type beat
+	CO/bananaville/yung brownie. - Bramble Blast type beat.brstm
+	Volume: 80
 	Frequency: 40
 
-	Battlefield (Brawl) Ver. 2
-	X25.brstm (0x2711)
+################
+Battlefield.tlst - 10 tracks
+
+	Deep Mountains (Muramasa)
+	CO/bf/Deep Mountains (Muramasa).brstm
+	Volume: 80
 	Frequency: 40
 
-	Menu (Super Smash Bros. Melee)
-	T02.brstm (0x27EE)
+	Flower Man (DELTARUNE)
+	CO/bf/Flower Man (DELTARUNE).brstm
+	Volume: 120
 	Frequency: 40
 
-	Menu (Super Smash Bros. Melee) Ver. 2
-	X18.brstm (0x270A)
+	Guardian of The Former Seas (Terraria Calamity)
+	CO/bf/Guardian of The Former Seas (Terraria Calamity).brstm
+	Volume: 80
 	Frequency: 40
 
-	Battlefield (Melee)
-	W21.brstm (0x2813)
+	Magnificent Palace (Muramasa)
+	CO/bf/Magnificent Palace (Muramasa).brstm
+	Volume: 75
 	Frequency: 40
 
-	Multi-Man Melee 1
-	W23.brstm (0x2815)
+	Marionette (Guilty Gear Xrd)
+	CO/bf/Marionette (Guilty Gear Xrd).brstm
+	Volume: 75
 	Frequency: 40
 
-	Multi-Man Melee 2
-	Melee/Multi-Man Melee 2.brstm
-	Volume: 60
+	Momentary Life (Guilty Gear X2)
+	CO/bf/Momentary Life (Guilty Gear X2).brstm
+	Volume: 70
 	Frequency: 40
 
-	Break the Targets (Melee)
-	Melee/Break the Targets.brstm
-	Volume: 100
+	Noontide (Guilty Gear X2)
+	CO/bf/Noontide (Guilty Gear X2).brstm
+	Volume: 75
 	Frequency: 40
 
-	Marionation Gear (Chousoujuu Mecha MG)
-	R07.brstm (0x27D7)
+	The Lily of Steel (Guilty Gear Xrd)
+	CO/bf/The Lily of Steel (Guilty Gear Xrd).brstm
+	Volume: 85
 	Frequency: 40
-	Song delay: 18
 
-	You Will Know Our Names (Xenoblade Chronicles)
-	Modern/You Will Know Our Names.brstm
-	Volume: 90
+	The Midnight Carnival (Guilty Gear X2)
+	CO/bf/The Midnight Carnival (Guilty Gear X2).brstm
+	Volume: 80
 	Frequency: 40
-	Song delay: -1
 
-	Shin Onigashima
-	Q08.brstm (0x27CA)
+	Unfinished Battle (Xenoblade Chronicles)
+	CO/bf/Unfinished Battle (Xenoblade Chronicles).brstm
+	Volume: 80
 	Frequency: 40
 
 ################
@@ -382,29 +391,6 @@ Break_The_Targets.tlst - 2 tracks
 	Frequency: 40
 
 ################
-Bridge_Of_Eldin.tlst - 5 tracks
-
-	Main Theme (The Legend of Zelda)
-	C02.brstm (0x2734)
-	Frequency: 40
-
-	Main Theme (Twilight Princess ver.)
-	C17.brstm (0x2743)
-	Frequency: 40
-
-	Title (The Legend of Zelda)
-	C01.brstm (0x2733)
-	Frequency: 40
-
-	The Hidden Village
-	C18.brstm (0x2744)
-	Frequency: 40
-
-	Midna's Lament
-	C19.brstm (0x2745)
-	Frequency: 40
-
-################
 Brinstar.tlst - 5 tracks
 
 	Brinstar (Melee ver.)
@@ -602,48 +588,21 @@ Castle_Siege_Brawl.tlst - 13 tracks
 	Frequency: 40
 
 ################
-Ceres_Space_Colony.tlst - 9 tracks
+Ceres_Space_Colony.tlst - 3 tracks
 
-	Chozo Laboratory
-	Metroid/Chozo Laboratory.brstm
-	Volume: 85
+	Archetype (Castle Crashers)
+	CO/ceres/Archetype (Castle Crashers).brstm
+	Volume: 70
 	Frequency: 40
 
-	Vs. Ridley
-	D04.brstm (0x2749)
+	Chum Bucket Lab (Battle for Bikini Bottom)
+	CO/ceres/Chum Bucket Lab (Battle for Bikini Bottom).brstm
+	Volume: 90
 	Frequency: 40
 
-	Vs. Sylux
-	Metroid/Vs. Sylux.brstm
-	Volume: 60
-	Frequency: 40
-
-	Vs. Serris
-	Metroid/Vs. Serris.brstm
-	Volume: 65
-	Frequency: 40
-
-	Surface of SR-388
-	Metroid/Surface of SR-388.brstm
-	Volume: 65
-	Frequency: 40
-
-	Sector 1
-	D06.brstm (0x274B)
-	Frequency: 40
-
-	Vs. Meta Ridley
-	D09.brstm (0x274E)
-	Frequency: 40
-
-	Skytown
-	Metroid/Skytown.brstm
-	Volume: 80
-	Frequency: 40
-
-	Green Brinstar
-	Metroid/Green Brinstar.brstm
-	Volume: 73
+	Hellion (Neon White)
+	CO/ceres/Hellion (Neon White).brstm
+	Volume: 70
 	Frequency: 40
 
 ################
@@ -1493,71 +1452,51 @@ Draculas_Castle.tlst - 4 tracks
 	Frequency: 40
 
 ################
-Dream_Land.tlst - 14 tracks
-
-	Gourmet Race
-	Kirby/Gourmet Race (SSB).brstm
-	Volume: 65
-	Frequency: 40
-
-	King Dedede's Theme
-	F02.brstm (0x2758)
-	Frequency: 40
-
-	Sand Canyon
-	Kirby/Sand Canyon.brstm
-	Volume: 90
-	Frequency: 40
-
-	Masked Dedede
-	Kirby/Masked Dedede (KTD).brstm
-	Volume: 60
-	Frequency: 40
-
-	Boss Theme Medley
-	F03.brstm (0x2759)
-	Frequency: 40
-
-	Butter Building
-	F04.brstm (0x275A)
-	Frequency: 40
-	Song delay: 84
-
-	Checker Knights
-	F10.brstm (0x2760)
-	Frequency: 40
-
-	Vs. The Wicked Company
-	Kirby/Vs. The Wicked Company.brstm
-	Volume: 85
-	Frequency: 40
-
-	Rainbow Route
-	F09.brstm (0x275F)
-	Frequency: 40
-
-	Pop Star
-	Kirby/Pop Star.brstm
-	Volume: 80
-	Frequency: 40
+Dream_Land.tlst - 9 tracks
 
 	Ripple Star Map
 	Kirby/Ripple Star Map.brstm
 	Volume: 62
 	Frequency: 40
 
-	Boss Battle (Kirby 64)
-	Kirby/Boss Battle [K64].brstm
-	Volume: 100
+	A Cargo of Fineries (Shovel Knight)
+	CO/dl/A Cargo of Fineries (Shovel Knight).brstm
+	Volume: 65
 	Frequency: 40
 
-	Meadow Breeze
-	Kirby/Meadow Breeze.brstm
+	Full Steam VENGEANCE!! (Rivals of Aether)
+	CO/dl/Full Steam VENGEANCE!! (Rivals of Aether).brstm
+	Volume: 65
+	Frequency: 40
+
+	Hammer of Justice (DELTARUNE)
+	CO/dl/Hammer of Justice (DELTARUNE).brstm
+	Volume: 110
+	Frequency: 40
+
+	Lovely Mountains (Lovely Planet)
+	CO/dl/Lovely Mountains (Lovely Planet).brstm
 	Volume: 80
 	Frequency: 40
 
-	Meta Knight's Revenge
-	F06.brstm (0x275C)
+	Popular Potpourri (VVVVVV)
+	CO/dl/Popular Potpourri (VVVVVV).brstm
+	Volume: 90
+	Frequency: 40
+
+	Saturnian Superstar (Slap City)
+	CO/dl/Saturnian Superstar (Slap City).brstm
+	Volume: 80
+	Frequency: 40
+
+	shwang - cosmos
+	CO/dl/shwang - cosmos.brstm
+	Volume: 70
+	Frequency: 40
+
+	Slicing The Wind (Cladun)
+	CO/dl/Slicing The Wind (Cladun).brstm
+	Volume: 75
 	Frequency: 40
 
 ################
@@ -1661,52 +1600,31 @@ Electroplankton.tlst - 2 tracks
 	Frequency: 40
 
 ################
-Final_Destination.tlst - 10 tracks
+Final_Destination.tlst - 5 tracks
 
-	Final Destination (Super Smash Bros. Melee)
-	W25.brstm (0x2817)
+	Agni Kai (Avatar: The Last Airbender)
+	CO/fd/Agni Kai (Avatar The Last Airbender).brstm
+	Volume: 100
 	Frequency: 40
 
-	Final Destination (Super Smash Bros. Melee) Ver. 2
-	Melee/Final Destination.brstm
-	Volume: 60
+	Black Knife (DELTARUNE)
+	CO/fd/Black Knife (DELTARUNE).brstm
+	Volume: 100
 	Frequency: 40
 
-	Giga Bowser
-	W31.brstm (0x281D)
+	The Almighty (Persona 4)
+	CO/fd/The Almighty (Persona 4).brstm
+	Volume: 80
 	Frequency: 40
 
-	Credits (Super Smash Bros.)
-	T01.brstm (0x27ED)
+	The Death That I Deservioli (Pizza Tower)
+	CO/fd/The Death That I Deservioli (Pizza Tower).brstm
+	Volume: 65
 	Frequency: 40
 
-	Opening (Super Smash Bros. Melee)
-	T03.brstm (0x27EF)
-	Frequency: 40
-
-	Vs. Master Hand (Super Smash Bros.)
-	SSB64/Vs. Master Hand.brstm
-	Volume: 95
-	Frequency: 40
-
-	Vs. Master Hand (Super Smash Bros.) Ver. 2
-	SSB64/Vs. Master Hand (Remix).brstm
-	Volume: 68
-	Frequency: 40
-	Song delay: 45
-
-	Main Theme (Project M)
-	Project M/Main Theme.brstm
-	Volume: 55
-	Frequency: 40
-
-	Vs. Tabuu
-	Y07.brstm (0x2825)
-	Frequency: 40
-
-	The One Who Rules All (The Last Story)
-	Modern/The One Who Rules All.brstm
-	Volume: 60
+	Zanza the Divine (Xenoblade Chronicles)
+	CO/fd/Zanza the Divine (Xenoblade Chronicles).brstm
+	Volume: 70
 	Frequency: 40
 
 ################
@@ -1762,66 +1680,61 @@ Flat_Zone.tlst - 4 tracks
 	Frequency: 40
 
 ################
-Fountain_Of_Dreams.tlst - 12 tracks
+Fountain_Of_Dreams.tlst - 11 tracks
 
-	Gourmet Race (Melee)
-	W06.brstm (0x2804)
-	Frequency: 40
-
-	The Legendary Air Ride Machine
-	F01.brstm (0x2757)
-	Frequency: 40
-	Song delay: -1
-
-	Moonstruck Blossom
-	Kirby/Moonstruck Blossom.brstm
-	Volume: 65
-	Frequency: 40
-
-	Another Dimension
-	Kirby/Another Dimension.brstm
-	Volume: 60
-	Frequency: 40
-
-	Magma Flows
-	Kirby/Magma Flows.brstm
+	1NF3$+@+!0N (Terraria Calamity)
+	CO/fod/1NF3$+@+!0N (Terraria Calamity).brstm
 	Volume: 70
 	Frequency: 40
 
-	Vs. Marx
-	Kirby/Vs. Marx.brstm
-	Volume: 125
-	Frequency: 40
-
-	Sand Canyon Pyramid
-	Kirby/Sand Canyon Pyramid (KPR).brstm
-	Volume: 65
-	Frequency: 40
-
-	Heavy Lobster
-	Kirby/Heavy Lobster (KRC).brstm
-	Volume: 65
-	Frequency: 40
-
-	The Final Battle
-	Kirby/The Final Battle.brstm
-	Volume: 60
-	Frequency: 40
-
-	Candy Constellation
-	Kirby/Candy Constellation.brstm
+	alyzea - crystal settings
+	CO/fod/alyzea - crystal settings.brstm
 	Volume: 80
 	Frequency: 40
 
-	City Trial
-	Kirby/City Trial.brstm
-	Volume: 74
+	Aquarium Park (Sonic Colors)
+	CO/fod/Aquarium Park (Sonic Colors).brstm
+	Volume: 100
 	Frequency: 40
 
-	Victory Road
-	H06.brstm
-	[Event Match exclusive]
+	Aquatic Ambiance (ViaNova Remix)
+	CO/fod/Aquatic Ambiance (ViaNova Remix).brstm
 	Volume: 80
+	Frequency: 40
+
+	Extraterrestrial Wahwahs (Pizza Tower)
+	CO/fod/Extraterrestrial Wahwahs (Pizza Tower).brstm
+	Volume: 80
+	Frequency: 40
+
+	Glass Ocean (Neon White)
+	CO/fod/Glass Ocean (Neon White).brstm
+	Volume: 70
+	Frequency: 40
+
+	Neon Universe EX (Rivals of Aether)
+	CO/fod/Neon Universe EX (Rivals of Aether).brstm
+	Volume: 70
+	Frequency: 40
+
+	Polytrope (Cobalt Core)
+	CO/fod/Polytrope (Cobalt Core).brstm
+	Volume: 90
+	Frequency: 40
+
+	Positive Force (VVVVVV)
+	CO/fod/Positive Force (VVVVVV).brstm
+	Volume: 80
+	Frequency: 40
+
+	Predestined Fate remixed (VVVVVV)
+	CO/fod/Predestined Fate remixed (VVVVVV).brstm
+	Volume: 95
+	Frequency: 40
+
+	Virtual Paradise (Neon White)
+	CO/fod/Virtual Paradise (Neon White).brstm
+	Volume: 70
 	Frequency: 40
 
 ################
@@ -1989,12 +1902,7 @@ Gateway_Colosseum.tlst - 4 tracks
 	Frequency: 20
 
 ################
-Golden_Temple.tlst - 12 tracks
-
-	K. Rool's Acid Punk
-	DK/K. Rool's Acid Punk.brstm
-	Volume: 55
-	Frequency: 40
+Golden_Temple.tlst - 8 tracks
 
 	Mining Melancholy
 	DK/Mining Melancholy.brstm
@@ -2010,41 +1918,29 @@ Golden_Temple.tlst - 12 tracks
 	W26.brstm (0x2818)
 	Frequency: 40
 
-	DK Island Swing
-	DK/DK Island Swing (DKC.TF).brstm
-	Volume: 80
-	Frequency: 40
-
-	Battle for Storm Hill
-	B07.brstm (0x272F)
-	Frequency: 40
-
-	DK Jungle (Barrel Blast)
-	B10.brstm (0x2732)
-	Frequency: 40
-
-	Gangplank Galleon
-	B05.brstm (0x272D)
-	Frequency: 40
-
-	Stickerbush Symphony
+	Stickerbush Symphony (Brawl)
 	B06.brstm (0x272E)
 	Frequency: 40
 	Song delay: 144
 
-	Rocket Barrel 2
-	DK/Rocket Barrel 2.brstm
-	Volume: 60
+	yung brownie. - Bramble Blast type beat
+	CO/bananaville/yung brownie. - Bramble Blast type beat.brstm
+	Volume: 80
 	Frequency: 40
 
-	Fear Factory
-	DK/Fear Factory.brstm
-	Volume: 65
+	Gang-Plank Galleon (Ultimate)
+	CO/golden temple/Gang-Plank Galleon (Ultimate).brstm
+	Volume: 80
 	Frequency: 40
 
-	Hot Top Volcano
-	DK/Hot Top Volcano.brstm
-	Volume: 73
+	Gear Getaway
+	CO/golden temple/Gear Getaway.brstm
+	Volume: 80
+	Frequency: 40
+
+	Stickerbush Symphony (Avizura remix)
+	CO/golden temple/Stickerbush Symphony (Avizura remix).brstm
+	Volume: 80
 	Frequency: 40
 
 ################
@@ -2106,106 +2002,58 @@ Green_Greens.tlst - 7 tracks
 	Frequency: 40
 
 ################
-Green_Hill_Zone.tlst - 20 tracks
-
-	Green Hill Zone
-	U01.brstm (0x27F2)
-	Frequency: 40
-	Song delay: 84
-
-	Green Hill Zone (Generations ver.)
-	Sonic/Green Hill Zone (SG).brstm
-	Volume: 65
-	Frequency: 40
-	Song delay: 84
-
-	Open Your Heart
-	U08.brstm (0x27F9)
-	Frequency: 40
-
-	Live and Learn
-	U09.brstm (0x27FA)
-	Frequency: 40
-
-	Be Cool, Be Wild and Be Groovy
-	Sonic/Be Cool, Be Wild and Be Groovy.brstm
-	Volume: 75
-	Frequency: 40
-
-	Escape from the City
-	Sonic/City Escape.brstm
-	Volume: 75
-	Frequency: 40
-
-	That's the Way I Like It
-	Sonic/Metal Harbor.brstm
-	Volume: 70
-	Frequency: 40
-
-	Sonic Heroes
-	U10.brstm (0x27FB)
-	Frequency: 40
-
-	Seaside Hill
-	Sonic/Seaside Hill.brstm
-	Volume: 70
-	Frequency: 40
-
-	Right There, Ride On
-	U11.brstm (0x27FC)
-	Frequency: 40
-	Song delay: -1
-
-	Lights, Camera, Action!
-	Sonic/Lights, Camera, Action!.brstm
-	Volume: 70
-	Frequency: 40
-
-	Haunted Ship
-	Sonic/Haunted Ship.brstm
-	Volume: 65
-	Frequency: 40
-
-	Planet Wisp
-	Sonic/Planet Wisp (SG).brstm
-	Volume: 60
-	Frequency: 40
-
-	Flying Battery Zone
-	Sonic/Flying Battery Zone.brstm
-	Volume: 50
-	Frequency: 40
-	Song delay: 80
-
-	What U Need
-	Sonic/What U Need.brstm
-	Volume: 60
-	Frequency: 40
-
-	Super Sonic Racing
-	U07.brstm (0x27F8)
-	Frequency: 40
-
-	Sonic Boom
-	U06.brstm (0x27F7)
-	Frequency: 40
-
-	Turquoise Hill Zone
-	Sonic/Turquoise Hill Zone.brstm
-	Volume: 105
-	Frequency: 40
-	Song delay: -1
-
-	Theme of Knuckles (S3&K)
-	Sonic/Theme of Knuckles.brstm
-	Volume: 65
-	Frequency: 40
+Green_Hill_Zone.tlst - 10 tracks
 
 	Teknopathetic (Jet Set Radio Future)
 	SEGA/Teknopathetic.brstm
 	Volume: 75
 	Frequency: 40
 	Song delay: 200
+
+	Another Winter (Scott Pilgrim vs. The World)
+	CO/ghz/Another Winter (Scott Pilgrim vs. The World).brstm
+	Volume: 85
+	Frequency: 40
+
+	Blue Water, Blue Sky (Guilty Gear X2)
+	CO/ghz/Blue Water, Blue Sky (Guilty Gear X2).brstm
+	Volume: 75
+	Frequency: 40
+
+	Pride And Glory (Guilty Gear X2)
+	CO/ghz/Pride And Glory (Guilty Gear X2).brstm
+	Volume: 60
+	Frequency: 40
+
+	Ryu's Theme (Street Fighter 6)
+	CO/ghz/Ryu's Theme (Street Fighter 6).brstm
+	Volume: 100
+	Frequency: 40
+
+	shwang - challenger's journey
+	CO/ghz/shwang - challenger's journey.brstm
+	Volume: 70
+	Frequency: 40
+
+	shwang - money on the favorite
+	CO/ghz/shwang - money on the favorite.brstm
+	Volume: 75
+	Frequency: 40
+
+	Simple Life (Guilty Gear X2)
+	CO/ghz/Simple Life (Guilty Gear X2).brstm
+	Volume: 75
+	Frequency: 40
+
+	Starry Story (Guilty Gear Xrd)
+	CO/ghz/Starry Story (Guilty Gear Xrd).brstm
+	Volume: 70
+	Frequency: 40
+
+	Viewtiful Joe's Theme (Tatsunoko vs. Capcom)
+	CO/ghz/Viewtiful Joe's Theme (Tatsunoko vs. Capcom).brstm
+	Volume: 100
+	Frequency: 40
 
 ################
 Green_Hill_Zone_Brawl.tlst - 6 tracks
@@ -2541,39 +2389,60 @@ Kongo_Jungle_64.tlst - 1 track
 	Frequency: 40
 
 ################
-Luigis_Mansion.tlst - 7 tracks
+Luigis_Mansion.tlst - 11 tracks
 
-	Luigi's Mansion Theme
-	A09.brstm (0x271C)
-	Frequency: 40
-	Song delay: 190
-
-	Airship Theme (Super Mario Bros. 3)
-	A05.brstm (0x2718)
+	Endless (Nubby's Number Factory)
+	CO/lm/Endless (Nubby's Number Factory).brstm
+	Volume: 200
 	Frequency: 40
 
-	Luigi's Mansion (Mario Kart DS)
-	Mario Kart/Luigi's Mansion.brstm
-	Volume: 90
-	Frequency: 40
-
-	Mr. L, Green Thunder!
-	Mario/Mr. L, Green Thunder!.brstm
-	Volume: 35
-	Frequency: 40
-
-	Horror Land
-	Mario/Horror Land.brstm
+	Final Antasma Battle (M&L Dream Team)
+	CO/lm/Final Antasma Battle (M&L Dream Team).brstm
 	Volume: 80
 	Frequency: 40
 
-	Boss (New Super Mario Bros. Wii)
-	Mario/Boss (M&S 2016).brstm
-	Volume: 60
+	Keep In Gates (Guilty Gear X2)
+	CO/lm/Keep In Gates (Guilty Gear X2).brstm
+	Volume: 90
 	Frequency: 40
 
-	Bowser's Castle (Mario Kart Double Dash!!)
-	Mario Kart/Bowser's Castle [MKDD].brstm
+	Potential for Anything (VVVVVV)
+	CO/lm/Potential for Anything (VVVVVV).brstm
+	Volume: 75
+	Frequency: 40
+
+	-PSYCH OUT- (Street Fighter 3rd Strike)
+	CO/lm/-PSYCH OUT- (Street Fighter 3rd Strike).brstm
+	Volume: 90
+	Frequency: 40
+
+	Return To Slime (Terraria Calamity)
+	CO/lm/Return To Slime (Terraria Calamity).brstm
+	Volume: 70
+	Frequency: 40
+
+	Rude Buster PS1 remix (Spy Trolling)
+	CO/lm/Rude Buster PS1 remix (Spy Trolling).brstm
+	Volume: 100
+	Frequency: 40
+
+	Samantha (Stretch Panic)
+	CO/lm/Samantha (Stretch Panic).brstm
+	Volume: 85
+	Frequency: 40
+
+	Sin to Win! (Neon White)
+	CO/lm/Sin to Win! (Neon White).brstm
+	Volume: 70
+	Frequency: 40
+
+	THE RITUAL (Mesmalie)
+	CO/lm/THE RITUAL (Mesmalie).brstm
+	Volume: 85
+	Frequency: 40
+
+	Tombstone Arizona (Pizza Tower)
+	CO/lm/Tombstone Arizona (Pizza Tower).brstm
 	Volume: 80
 	Frequency: 40
 
@@ -2688,32 +2557,6 @@ Magnet_Train.tlst - 7 tracks
 	Frequency: 40
 
 ################
-Marble_Zone.tlst - 5 tracks
-
-	Marble Zone
-	Sonic/Marble Zone.brstm
-	Volume: 85
-	Frequency: 40
-
-	His World
-	U12.brstm (0x27FD)
-	Frequency: 40
-
-	Lava Reef Zone
-	Sonic/Lava Reef Zone.brstm
-	Volume: 80
-	Frequency: 40
-
-	Scrap Brain Zone
-	U02.brstm (0x27F3)
-	Frequency: 40
-
-	Spring Yard Zone
-	Sonic/Spring Yard Zone.brstm
-	Volume: 80
-	Frequency: 40
-
-################
 Mario_Bros.tlst - 5 tracks
 
 	Mario Bros.
@@ -2802,42 +2645,111 @@ Mario_Paint.tlst - 1 track
 	Frequency: 40
 
 ################
-Menu.tlst - 8 tracks
+Menu.tlst - 21 tracks
 
-	Menu 1
-	X02.brstm (0x26FA)
+	3DS Internet Settings
+	CO/Menu/3DS Internet Settings.brstm
+	Volume: 80
 	Frequency: 40
 
-	Menu 2
-	X03.brstm (0x26FB)
+	Actor's Anteroom (Melty Blood: Actress Again)
+	CO/Menu/Actor's Anteroom (Melty Blood Actress Again).brstm
+	Volume: 65
 	Frequency: 40
 
-	Menu (Super Smash Bros. Melee)
-	W30.brstm (0x281C)
+	Balatro
+	CO/Menu/Balatro.brstm
+	Volume: 140
 	Frequency: 40
 
-	Main Theme (Super Smash Bros. Brawl)
-	X01.brstm (0x26F9)
+	Beautiful Lie (Danganronpa V3)
+	CO/Menu/Beautiful Lie (Danganronpa V3).brstm
+	Volume: 70
 	Frequency: 40
 
-	Menu (Project M)
-	Project M/Menu.brstm
-	Volume: 60
+	BoSIM Nova (The Sims)
+	CO/Menu/BoSIM Nova (The Sims).brstm
+	Volume: 80
 	Frequency: 40
 
-	Trophy Tussle
-	Melee/Trophy.brstm
-	Volume: 50
+	Capsule Obtain (DBZ Budokai 3)
+	CO/Menu/Capsule Obtain (DBZ Budokai 3).brstm
+	Volume: 75
 	Frequency: 40
 
-	Wii Shop Channel
-	Modern/Wii Shop Channel.brstm
-	Volume: 50
+	Clocktowers Beneath the Sea (A Hat in Time)
+	CO/Menu/Clocktowers Beneath the Sea (A Hat in Time).brstm
+	Volume: 80
 	Frequency: 40
 
-	All-Star Rest Area
-	Project M/Rest Area.brstm
-	Volume: 91
+	Dance Of Swords (Steven Universe)
+	CO/Menu/Dance Of Swords (Steven Universe).brstm
+	Volume: 85
+	Frequency: 40
+
+	Epoch (Cobalt Core)
+	CO/Menu/Epoch (Cobalt Core).brstm
+	Volume: 85
+	Frequency: 40
+
+	Home - We're Finally Landing
+	CO/Menu/Home - We're Finally Landing.brstm
+	Volume: 80
+	Frequency: 40
+
+	JEDDI - Legend
+	CO/Menu/JEDDI - Legend.brstm
+	Volume: 100
+	Frequency: 40
+
+	Move It, Boy! (Pizza Tower)
+	CO/menu/Move It, Boy! (Pizza Tower).brstm
+	Volume: 75
+	Frequency: 40
+
+	sanctuary (Terraria Calamity)
+	CO/Menu/sanctuary (Terraria Calamity).brstm
+	Volume: 80
+	Frequency: 40
+
+	Sea Shanty 2 (RuneScape)
+	CO/Menu/Sea Shanty 2 (RuneScape).brstm
+	Volume: 80
+	Frequency: 40
+
+	Select a Meat (Arby's PS1)
+	CO/Menu/Select a Meat (Arby's PS1).brstm
+	Volume: 80
+	Frequency: 40
+
+	sherbet lobby (LuminousVale remix)
+	CO/Menu/sherbet lobby (LuminousVale remix).brstm
+	Volume: 80
+	Frequency: 40
+
+	SpongeBall & Floating Blocks Challenge (SpongeBob Movie Game)
+	CO/menu/SpongeBall & Floating Blocks Challenge (SpongeBob Movie Game).brstm
+	Volume: 75
+	Frequency: 40
+
+	The Offing (Sega Marine Fishing)
+	CO/Menu/The Offing (Sega Marine Fishing).brstm
+	Volume: 90
+	Frequency: 40
+
+	Thousand Cafe Zukan (DELTARUNE)
+	CO/Menu/Thousand Cafe Zukan (DELTARUNE).brstm
+	Volume: 95
+	Frequency: 40
+
+	Time to Learn (Beta Mix)
+	CO/Menu/Time to Learn (Beta Mix).brstm
+	Volume: 80
+	Frequency: 40
+
+	Title (Nubby's Number Factory)
+	CO/Menu/Title (Nubby's Number Factory).brstm
+	Volume: 120
 	Frequency: 40
 
 ################
@@ -3290,6 +3202,39 @@ Onett.tlst - 7 tracks
 	Frequency: 40
 
 ################
+Onion_Ocean.tlst - 6 tracks
+
+	1NF3$+@+!0N (Terraria Calamity)
+	CO/fod/1NF3$+@+!0N (Terraria Calamity).brstm
+	Volume: 70
+	Frequency: 40
+
+	alyzea - crystal settings
+	CO/fod/alyzea - crystal settings.brstm
+	Volume: 80
+	Frequency: 40
+
+	Aquarium Park (Sonic Colors)
+	CO/fod/Aquarium Park (Sonic Colors).brstm
+	Volume: 100
+	Frequency: 40
+
+	Aquatic Ambiance (ViaNova Remix)
+	CO/fod/Aquatic Ambiance (ViaNova Remix).brstm
+	Volume: 80
+	Frequency: 40
+
+	Glass Ocean (Neon White)
+	CO/fod/Glass Ocean (Neon White).brstm
+	Volume: 70
+	Frequency: 40
+
+	Virtual Paradise (Neon White)
+	CO/fod/Virtual Paradise (Neon White).brstm
+	Volume: 70
+	Frequency: 40
+
+################
 P+_Stadium.tlst - 13 tracks
 
 	Golden Forest (1080°Snowboarding)
@@ -3458,34 +3403,11 @@ Peachs_Castle_Melee.tlst - 4 tracks
 	Frequency: 40
 
 ################
-Phendrana.tlst - 6 tracks
+Phendrana.tlst - 1 track
 
-	Phendrana Drifts Depths
-	Metroid/Phendrana Drifts Depths.brstm
+	Antarctic Reinforcement (Terraria Calamity)
+	CO/phendrana/Antarctic Reinforcement (Terraria Calamity).brstm
 	Volume: 80
-	Frequency: 40
-
-	Vs. Serris
-	Metroid/Vs. Serris.brstm
-	Volume: 65
-	Frequency: 40
-
-	Vs. Parasite Queen
-	D08.brstm (0x274D)
-	Frequency: 40
-	Song delay: -1
-
-	Hunters
-	D10.brstm (0x274F)
-	Frequency: 40
-
-	Data Selection Screen
-	Y11.brstm (0x2829)
-	Frequency: 40
-
-	Skytown
-	Metroid/Skytown.brstm
-	Volume: 85
 	Frequency: 40
 
 ################
@@ -3631,96 +3553,66 @@ Pokemon_Stadium.tlst - 3 tracks
 	Song delay: -1
 
 ################
-Pokemon_Stadium_2.tlst - 18 tracks
+Pokemon_Stadium_2.tlst - 12 tracks
 
-	Battle! Champion Blue
-	Pokemon/Battle! Champion Blue (Origins).brstm
-	Volume: 55
+	Gateway Colosseum
+	Pokemon/Gateway Colosseum.brstm
+	Volume: 70
 	Frequency: 40
 
-	Battle! Team Rocket
-	Pokemon/Battle! Team Rocket.brstm
-	Volume: 55
-	Frequency: 40
-
-	Battle! Rival (Pokémon Omega Ruby & Alpha Sapphire)
-	Pokemon/Battle! Rival (ORAS).brstm
-	Volume: 55
-	Frequency: 40
-
-	Battle! Team Aqua / Team Magma
-	Pokemon/Battle! Team Aqua - Team Magma (ORAS).brstm
-	Volume: 55
-	Frequency: 40
-
-	Battle! Lorekeeper Zinnia
-	Pokemon/Battle! Lorekeeper Zinnia.brstm
-	Volume: 60
-	Frequency: 40
-
-	Battle! Champion Diantha
-	Pokemon/Battle! Champion Diantha.brstm
-	Volume: 105
-	Frequency: 40
-
-	Phos Volcano
-	Pokemon/Phos Volcano.brstm
-	Volume: 55
-	Frequency: 40
-
-	Rival Encounter! (Pokémon Gold & Silver)
-	Pokemon/Rival Encounter! [GS].brstm
-	Volume: 96
-	Frequency: 40
-	Song delay: -1
-
-	First Battle (Pokémon Colosseum)
-	Pokemon/First Battle.brstm
-	Volume: 60
-	Frequency: 40
-
-	Super Training!
-	Pokemon/Super Training!.brstm
+	Neon Colosseum
+	Pokemon/Neon Colosseum.brstm
 	Volume: 65
 	Frequency: 40
 
-	Ranger Wild Battle Medley
-	Pokemon/Ranger Wild Battle Medley.brstm
+	Cipher Peon Battle
+	CO/ps2/Cipher Peon Battle.brstm
 	Volume: 75
 	Frequency: 40
 
-	Pokémon Red & Blue Medley
-	W10.brstm (0x2808)
+	Fly of Beelzebub (Terraria Calamity)
+	CO/ps2/Fly of Beelzebub (Terraria Calamity).brstm
+	Volume: 60
 	Frequency: 40
 
-	Pokémon Gold & Silver Medley
-	W16.brstm (0x280E)
-	Frequency: 40
-	Song delay: -1
-
-	Victory Road (Pokémon Ruby & Sapphire)
-	H06.brstm (0x2773)
-	Frequency: 40
-	Song delay: 84
-
-	Battle! Team Galactic
-	H09.brstm (0x2776)
-	Frequency: 40
-	Song delay: 30
-
-	Battle! Wild Pokémon (Black 2 & White 2)
-	Pokemon/Battle! Wild Pokemon (B2W2).brstm
-	Volume: 85
-	Frequency: 40
-
-	Battle! Colress
-	Pokemon/Battle! Colress.brstm
-	Volume: 85
-	Frequency: 40
-
-	It's a Monster House!
-	Pokemon/It's a Monster House!.brstm
+	Main Street Colosseum
+	CO/ps2/Main Street Colosseum.brstm
 	Volume: 70
+	Frequency: 40
+
+	shwang - are you sweating
+	CO/ps2/shwang - are you sweating.brstm
+	Volume: 80
+	Frequency: 40
+
+	Stargazer Colosseum
+	CO/ps2/Stargazer Colosseum.brstm
+	Volume: 80
+	Frequency: 40
+
+	Sunny Park Colosseum
+	CO/ps2/Sunny Park Colosseum.brstm
+	Volume: 70
+	Frequency: 40
+
+	Sunset Colosseum
+	CO/ps2/Sunset Colosseum.brstm
+	Volume: 75
+	Frequency: 40
+
+	Typing Adventure Boss Battle
+	CO/ps2/Typing Adventure Boss Battle.brstm
+	Volume: 85
+	Frequency: 40
+
+	Uncover the Truth (AA Investigations 2)
+	CO/ps2/Uncover the Truth (AA Investigations 2).brstm
+	Volume: 85
+	Frequency: 40
+
+	Waterfall Colosseum
+	CO/ps2/Waterfall Colosseum.brstm
+	Volume: 80
 	Frequency: 40
 
 ################
@@ -4031,13 +3923,13 @@ Rest_Area.tlst - 2 tracks
 Results.tlst - 51 tracks
 
 	Mario
-	Z01.brstm
-	Volume: 80
+	CO/results/Victory (Paper Mario).brstm
+	Volume: 90
 	Frequency: 40
 
 	Donkey Kong
-	Z02.brstm
-	Volume: 80
+	CO/results/Oh banana (DK64).brstm
+	Volume: 85
 	Frequency: 40
 
 	Link
@@ -4136,8 +4028,8 @@ Results.tlst - 51 tracks
 	Frequency: 40
 
 	Wario
-	Z21.brstm
-	Volume: 80
+	CO/results/Boss Defeated (Pizza Tower).brstm
+	Volume: 75
 	Frequency: 40
 
 	Meta Knight
@@ -4146,7 +4038,7 @@ Results.tlst - 51 tracks
 	Frequency: 40
 
 	Pit
-	Z23.brstm
+	CO/results/Mission Complete (Neon White).brstm
 	Volume: 80
 	Frequency: 40
 
@@ -4201,7 +4093,7 @@ Results.tlst - 51 tracks
 	Frequency: 40
 
 	Ike
-	Z17.brstm
+	J12.brstm
 	Volume: 80
 	Frequency: 40
 
@@ -4221,7 +4113,7 @@ Results.tlst - 51 tracks
 	Frequency: 40
 
 	Mewtwo
-	Z08.brstm
+	CO/results/Mewtwo Strikes Back (Project M).brstm
 	Volume: 80
 	Frequency: 40
 
@@ -4281,7 +4173,7 @@ Results.tlst - 51 tracks
 	Frequency: 40
 
 	<null>
-	SSB64/Bonus.brstm
+	CO/results/Phoenix Wright - Objection! 2001 (Cadenza Remix).brstm
 	Volume: 80
 	Frequency: 40
 
@@ -4705,79 +4597,55 @@ Sky_Sanctuary.tlst - 13 tracks
 	Frequency: 40
 
 ################
-Smashville.tlst - 16 tracks
+Smashville.tlst - 10 tracks
 
-	Title (Animal Crossing)
-	Animal Crossing/Title.brstm
-	Volume: 90
-	Frequency: 40
-
-	K.K. Cruisin'
-	Animal Crossing/K.K. Cruisin'.brstm
-	Volume: 80
-	Frequency: 40
-
-	2:00 a.m. (AC: Wild World)
-	Animal Crossing/2.00 a.m..brstm
+	Buckycubes - Swing (Baker Cat)
+	CO/sv/Buckycubes - Swing (Baker Cat).brstm
 	Volume: 85
 	Frequency: 40
 
-	Go K.K. Rider!
-	N02.brstm (0x27B4)
-	Frequency: 40
-
-	Lip's Theme (Panel de Pon)
-	R06.brstm (0x27D6)
-	Frequency: 40
-
-	Personal Trainer: Cooking
-	R13.brstm (0x27DD)
-	Frequency: 40
-
-	Title (Big Brain Academy)
-	R08.brstm (0x27D8)
-	Frequency: 40
-
-	Opening Theme (Wii Sports)
-	R16.brstm (0x27E0)
-	Frequency: 40
-
-	Gyromite
-	Q02.brstm (0x27C4)
-	Frequency: 40
-	Song delay: 168
-
-	Remix 10 (Rhythm Heaven)
-	Modern/Remix 10.brstm
-	Volume: 64
-	Frequency: 40
-
-	Minor Circuit (Punch Out!!)
-	Retro/Minor Circuit.brstm
-	Volume: 70
-	Frequency: 40
-
-	V Commander Aim (Custom Robo V2)
-	Retro/V Commander Aim.brstm
+	Casino (Huniepop 2)
+	CO/sv/Casino (Huniepop 2).brstm
 	Volume: 95
 	Frequency: 40
 
-	Title (3D Hot Rally)
-	Q09.brstm (0x27CB)
+	Deep Mentality (Persona 3 Reload)
+	CO/sv/Deep Mentality (Persona 3 Reload).brstm
+	Volume: 70
 	Frequency: 40
 
-	Title (Stunt Race FX)
-	Retro/Title [SRFX].brstm
-	Volume: 125
+	Jack-a-Dandy (Guilty Gear Xrd)
+	CO/sv/Jack-a-Dandy (Guilty Gear Xrd).brstm
+	Volume: 65
 	Frequency: 40
 
-	Staff Roll (Famicom Detective Club)
-	Retro/Staff Roll [FDC].brstm
-	Volume: 60
+	Midnight Meatride (Arby's PS1)
+	CO/sv/Midnight Meatride (Arby's PS1).brstm
+	Volume: 70
 	Frequency: 40
 
-	King Dedede's Theme
-	F02.brstm
+	Pressure Cooker (VVVVVV)
+	CO/sv/Pressure Cooker (VVVVVV).brstm
+	Volume: 65
+	Frequency: 40
+
+	Rhythmical Bustle (Melty Blood)
+	CO/sv/Rhythmical Bustle (Melty Blood).brstm
+	Volume: 95
+	Frequency: 40
+
+	Sora Iro Days Jazz Ver. (Tengen Toppa Gurren Lagann)
+	CO/sv/Sora Iro Days Jazz Ver. (Tengen Toppa Gurren Lagann).brstm
+	Volume: 70
+	Frequency: 40
+
+	TOO GOOD TOO BAD (Cowboy Bebop)
+	CO/sv/TOO GOOD TOO BAD (Cowboy Bebop).brstm
+	Volume: 65
+	Frequency: 40
+
+	Wild Side Instrumental (Beastars)
+	CO/sv/Wild Side Instrumental (Beastars).brstm
 	Volume: 80
 	Frequency: 40
 
@@ -4971,93 +4839,51 @@ Subspace.tlst - 5 tracks
 	Frequency: 40
 
 ################
-Temple_of_Time.tlst - 11 tracks
+Temple_of_Time.tlst - 9 tracks
 
-	Ganondorf Battle (Twilight Princess)
-	Zelda/Ganondorf Battle.brstm
-	Volume: 105
+	Culex Battle (Super Mario RPG Remake)
+	CO/tot/Culex Battle (Super Mario RPG Remake).brstm
+	Volume: 90
 	Frequency: 40
 
-	Main Theme (Twilight Princess ver.)
-	C17.brstm (0x2743)
+	Friendship (Bayonetta)
+	CO/tot/Friendship (Bayonetta).brstm
+	Volume: 60
 	Frequency: 40
 
-	The Hidden Village
-	C18.brstm (0x2744)
+	GAURDIAN (DELTARUNE)
+	CO/tot/GAURDIAN (DELTARUNE).brstm
+	Volume: 100
 	Frequency: 40
 
-	The Dark World
-	C04.brstm (0x2736)
-	Frequency: 40
-
-	Black Mist
-	C05.brstm (0x2737)
-	Frequency: 40
-
-	Ballad of the Goddess
-	Zelda/Ballad of the Goddess.brstm
-	Volume: 95
-	Frequency: 40
-
-	Temple
-	W24.brstm (0x2816)
-	Frequency: 40
-
-	Great Temple / Temple
-	C03.brstm (0x2735)
-	Frequency: 40
-
-	Hyrule Castle
-	Zelda/Hyrule Castle.brstm
+	Holy Orders (Guilty Gear X2)
+	CO/tot/Holy Orders (Guilty Gear X2).brstm
 	Volume: 80
 	Frequency: 40
 
-	Title (The Legend of Zelda)
-	C01.brstm (0x2733)
-	Frequency: 10
+	In the Halls of the Usurper (Rivals ver.)
+	CO/tot/In the Halls of the Usurper (Rivals ver.).brstm
+	Volume: 75
+	Frequency: 40
 
-	Main Theme (The Legend of Zelda)
-	C02.brstm (0x2734)
-	Frequency: 10
-
-################
-Temple_of_Time_OoT.tlst - 8 tracks
-
-	Main Theme (The Legend of Zelda)
-	Zelda/Main Theme (Melee).brstm
+	Piercing the Sky (VVVVVV)
+	CO/tot/Piercing the Sky (VVVVVV).brstm
 	Volume: 80
 	Frequency: 40
 
-	Saria's Song
-	Zelda/Saria's Song.brstm
+	Plain Asia (Dark PHOENiX)
+	CO/tot/Plain Asia (Dark PHOENiX).brstm
+	Volume: 65
+	Frequency: 40
+
+	The 13th Struggle (Kingdom Hearts II)
+	CO/tot/The 13th Struggle (Kingdom Hearts II).brstm
 	Volume: 80
 	Frequency: 40
 
-	Hyrule Field
-	C08.brstm (0x273A)
-	Frequency: 40
-	Song delay: 150
-
-	Song of Storms
-	C10.brstm (0x273C)
-	Frequency: 40
-	Song delay: 84
-
-	Ocarina of Time Medley
-	C09.brstm (0x273B)
-	Frequency: 40
-	Song delay: -1
-
-	Gerudo Valley
-	C13.brstm (0x273F)
-	Frequency: 40
-
-	Temple
-	W24.brstm (0x2816)
-	Frequency: 40
-
-	Great Temple / Temple
-	C03.brstm (0x2735)
+	The Devoted (Fire Emblem: Radiant Dawn)
+	CO/tot/The Devoted (Fire Emblem Radiant Dawn).brstm
+	Volume: 70
 	Frequency: 40
 
 ################
@@ -5348,6 +5174,49 @@ Wario_Castle.tlst - 5 tracks
 	Crescent Moon Village
 	Wario/Crescent Moon Village.brstm
 	Volume: 65
+	Frequency: 40
+
+################
+Wario_Gold_Mine.tlst - 8 tracks
+
+	Toad's Factory (Mario Kart Wii)
+	Mario Kart/Toad's Factory.brstm
+	Volume: 65
+	Frequency: 40
+
+	And My Name's Booster! (Remake)
+	CO/gold mine/And My Name's Booster! (Remake).brstm
+	Volume: 95
+	Frequency: 40
+
+	Crystal Canyon (Mario Strikers Charged)
+	CO/gold mine/Crystal Canyon (Mario Strikers Charged).brstm
+	Volume: 75
+	Frequency: 40
+
+	Haven't You Got Eyes in Your Head (Guilty Gear X2)
+	CO/gold mine/Haven't You Got Eyes in Your Head (Guilty Gear X2).brstm
+	Volume: 50
+	Frequency: 40
+
+	Ortiz Farm (Tekken 8)
+	CO/gold mine/Ortiz Farm (Tekken 8).brstm
+	Volume: 80
+	Frequency: 40
+
+	Steam Gardens (Super Mario Odyssey)
+	CO/gold mine/Steam Gardens (Super Mario Odyssey).brstm
+	Volume: 85
+	Frequency: 40
+
+	The Spider's Thread (Guilty Gear Xrd)
+	CO/gold mine/The Spider's Thread (Guilty Gear Xrd).brstm
+	Volume: 80
+	Frequency: 40
+
+	Yeehaw Deliveryboy (Pizza Tower)
+	CO/gold mine/Yeehaw Deliveryboy (Pizza Tower).brstm
+	Volume: 95
 	Frequency: 40
 
 ################

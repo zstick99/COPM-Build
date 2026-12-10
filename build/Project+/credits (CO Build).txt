@@ -195,3 +195,13 @@ Base - Base - Gardenville by Red98, with updates by ilikepizza107, CO Balloon by
 -Green Hill Zone-
 L - Frontier Village by NNBEF
 R - Seaside Hill Zone by NNBEF
+
+#######################################
+Menus
+#######################################
+
+CSS and SSS by Zee, with credit to ilikepizza107
+
+Stocks on stage select by ilikepizza107 and QuickLava
+
+Stage stats by Iris Flower
