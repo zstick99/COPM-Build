@@ -197,10 +197,42 @@ Base - Base - Gardenville by Red98, with updates by ilikepizza107, CO Balloon by
 L - Frontier Village by NNBEF
 R - Seaside Hill Zone by NNBEF
 
-_______________________________________
-
 -Metal Cavern-
 Base - Big Metal Cavern by mawwwk
+
+-WarioWare Inc.-
+Base - anti-camping mechanics WW by MarioDox
+R - anti-camping Ashley alt by MarioDox
+
+_______________________________________
+
+-Custom stages from the Ontario and Smashing Grounds builds-
+
+Kongo Jungle -> Kongo Jungle (Ontario)
+
+Bowser's Castle -> Bowser's Keep
+
+Castle Siege -> Phendrana (Ontario)
+
+Saffron City -> Saffron City (Ontario)
+
+Dracula's Castle -> Dracula's Castle (Ontario)
+
+Lylat Cruise -> Great Fairy Fountain
+
+Skyworld -> Chaos Angel
+
+Sky Sanctuary Zone -> Sky Sanctuary Zone (Mt. Pyre reskin)
+
+Planet Zebes -> Crateria
+
+Dinosaur Land -> Yoshi's Island Flat
+
+Subspace -> Tiny FD
+
+PictoChat -> PictoChat Melody
+
+Hyrule Castle -> Throne Room
 
 #######################################
 Menus
@@ -211,3 +243,5 @@ CSS and SSS by Zee, with credit to ilikepizza107
 Stocks on stage select by ilikepizza107 and QuickLava
 
 Stage stats by Iris Flower
+
+Per-Port Random Subset by 2gifts
