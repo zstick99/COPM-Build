@@ -196,6 +196,11 @@ Base - Base - Gardenville by Red98, with updates by ilikepizza107, CO Balloon by
 L - Frontier Village by NNBEF
 R - Seaside Hill Zone by NNBEF
 
+_______________________________________
+
+-Metal Cavern-
+Base - Big Metal Cavern by mawwwk
+
 #######################################
 Menus
 #######################################
