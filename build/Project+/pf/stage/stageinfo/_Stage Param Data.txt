@@ -97,9 +97,8 @@ Big_Blue_Z.param
 Bowser_Castle.param
 
 	STGBOWSERCASTLE.pac
-	st_bowsercastle.rel
+	st_battle.rel
 	Bowsers_Castle.tlst
-	SFX / GFX: 0x0201 / 0x0032
 
 ################
 Bowser_Castle_L.param
@@ -151,95 +150,6 @@ Break_The_Targets.param
 	Flags: OldSubstage
 
 ################
-Castle_Siege.param
-
-	[Substages / DualLoad]
-	- STGCASTLESIEGE.pac
-	- STGCASTLESIEGE_SBG.pac
-
-	st_castlesiege_notransform.rel
-	Castle_Siege.tlst
-	SFX / GFX: 0x005E / 0x004A
-	MemoryAllocation: 0x4B3300 (4928256 bytes)
-	Flags: DualLoad
-
-################
-Castle_Siege_L.param
-
-	STGCASTLESIEGE_L_GUIDANCE.pac
-	st_final.rel
-	Tower_of_Guidance.tlst
-	SFX / GFX: 0x005E / 0x004A
-	MemoryAllocation: 0x2000 (8192 bytes)
-
-################
-Castle_Siege_ML_00.param
-
-	[Substages / DualLoad]
-	- STGCASTLESIEGE.pac
-	- STGEMBLEM_02.pac
-
-	st_castlesiege_02.rel
-	Castle_Siege.tlst
-	SFX / GFX: 0x005E / 0x004A
-	MemoryAllocation: 0x483300 (4731648 bytes)
-	Flags: DualLoad
-
-################
-Castle_Siege_ML_01.param
-
-	[Substages / DualLoad]
-	- STGEMBLEM.pac
-	- STGEMBLEM_00.pac
-	- STGEMBLEM_01.pac
-	- STGEMBLEM_02.pac
-
-	st_castlesiege.rel
-	Castle_Siege_Brawl.tlst
-	SFX / GFX: 0x005E / 0x004A
-	MemoryAllocation: 0x483300 (4731648 bytes)
-	Flags: DualLoad
-
-################
-Castle_Siege_MR_00.param
-
-	[Substages / DualLoad]
-	- STGCASTLESIEGE.pac
-	- STGEMBLEM_00.pac
-
-	st_castlesiege_notransform.rel
-	Castle_Siege.tlst
-	SFX / GFX: 0x005E / 0x004A
-	MemoryAllocation: 0x483300 (4731648 bytes)
-	Flags: DualLoad
-
-################
-Castle_Siege_R.param
-
-	[Substages / DualLoad]
-	- STGCASTLESIEGE_R_TOT_SIEGE.pac
-	- STGCASTLESIEGE_R_SBG.pac
-
-	st_castlesiege_notransform.rel
-	Castle_Siege.tlst
-	SFX / GFX: 0x005E / 0x004A
-	MemoryAllocation: 0x483300 (4731648 bytes)
-	Flags: DualLoad
-
-################
-Castle_Siege_Z.param
-
-	[Substages / DualLoad]
-	- STGCASTLESIEGE_Z_BF_SIEGE.pac
-	- STGCASTLESIEGE_Z_SBG.pac
-
-	st_castlesiege_notransform.rel
-	Castle_Siege.tlst
-	SFX / GFX: 0x005E / 0x004A
-	MemoryAllocation: 0x483300 (4731648 bytes)
-	Flags: DualLoad
-
-################
 Ceres_Space_Colony.param
 
 	STGCERESSPACECOLONY.pac
@@ -266,6 +176,20 @@ Ceres_Space_Colony_Z.param
 	STGCERESSPACECOLONY_Z_COLONY_X.pac
 	st_final.rel
 	Ceres_Space_Colony.tlst
+
+################
+Chaos_Angel.param
+
+	STGCHAOSANGEL_ONPM.pac
+	st_palutena.rel
+	Green_Hill_Zone.tlst
+
+################
+Chaos_Angel_R.param
+
+	STGCHAOSANGEL_ONPM_R_ARK.pac
+	st_greenhill_act2.rel
+	Space_Colony_Ark.tlst
 
 ################
 Clock_Town.param
@@ -407,7 +331,7 @@ Dead_Line_Z.param
 
 	STGDEADLINE_Z_SSZ_SPACECOLONY.pac
 	st_greenhill_act2.rel
-	Space_Colony_ARK.tlst
+	Space_Colony_Ark.tlst
 
 ################
 Delfino_Secret.param
@@ -449,9 +373,9 @@ Delfino_Secret_Z.param
 ################
 Dinosaur_Land.param
 
-	STGDINOSAURLAND.pac
-	st_dxyorster.rel
-	Yoshis_Island_Melee.tlst
+	STGYOSHISISLAND_FLAT.pac
+	st_crayon_noshyguy_nosfx.rel
+	Yoshis_Island.tlst
 
 ################
 Dinosaur_Land_L.param
@@ -463,8 +387,8 @@ Dinosaur_Land_L.param
 ################
 Dinosaur_Land_R.param
 
-	STGDINOSAURLAND_R_GHZ_DINOSAUR.pac
-	st_greenhill_ht.rel
+	STGDINOSAURLAND.pac
+	st_dxyorster.rel
 	Yoshis_Island_Melee.tlst
 
 ################
@@ -641,6 +565,34 @@ Event_31.param
 	STGTEMPLEOFTIME_ML_THRONE.pac
 	st_final.rel
 	Temple_of_Time.tlst
+
+################
+Fairy_Fountain.param
+
+	[Substages / RandomVariance]
+	- STGFAIRYFOUNTAIN_00_ORANGE.pac
+	- STGFAIRYFOUNTAIN_01_PINK.pac
+	- STGFAIRYFOUNTAIN_02_GREEN.pac
+	- STGFAIRYFOUNTAIN_03_BLUE.pac
+	- STGFAIRYFOUNTAIN_04_YELLOW.pac
+
+	st_final.rel
+	Onion_Ocean.tlst
+
+################
+Fairy_Fountain_L.param
+
+	STGHYRULETEMPLE_L_SKYLOFT.pac
+	st_dxshrine.rel
+	Skyloft.tlst
+
+################
+Fairy_Fountain_R.param
+
+	STGHYRULETEMPLE_Z_SV_SKYLOFT.pac
+	st_smashville_ht.rel
+	Skyloft.tlst
+	SFX / GFX: 0x0064 / 0x0032
 
 ################
 Final_Destination.param
@@ -1011,9 +963,9 @@ Home_Run.param
 ################
 Hyrule_Castle.param
 
-	STGHYRULECASTLE.pac
-	st_hyrulecastle64.rel
-	Hyrule_Castle.tlst
+	STGTEMPLEOFTIME_ML_THRONE.pac
+	st_final.rel
+	Temple_of_Time.tlst
 
 ################
 Hyrule_Castle_L.param
@@ -1147,8 +1099,9 @@ Jungle_Japes_Z.param
 Kongo_Jungle.param
 
 	STGKONGOJUNGLE.pac
-	st_kongojungle64.rel
+	st_kongojungleredux.rel
 	Kongo_Jungle.tlst
+	SFX / GFX: 0x00D9 / 0x0032
 
 ################
 Kongo_Jungle_L.param
@@ -1167,9 +1120,10 @@ Kongo_Jungle_MR_00.param
 ################
 Kongo_Jungle_R.param
 
-	STGKONGOJUNGLE_R_GHZ_HORNETHOLE.pac
-	st_greenhill_ht.rel
-	Hornet_Hole.tlst
+	STGKONGOJUNGLE_R_BOB.pac
+	st_kongojungleredux.rel
+	Bob-Omb_Battlefield.tlst
+	SFX / GFX: 0x00D9 / 0x0032
 
 ################
 Kongo_Jungle_Z.param
@@ -1210,61 +1164,6 @@ Luigis_Mansion_Z.param
 	Delfino_Secret.tlst
 
 ################
-Lylat_Cruise.param
-
-	[Substages / DualLoad]
-	- STGLYLATCRUISE.pac
-	- STGSTARFOX_ASTEROID.pac
-	- STGSTARFOX_BATTLESHIP.pac
-	- STGSTARFOX_CORNERIA.pac
-	- STGSTARFOX_SPACE.pac
-
-	st_starfox_norotate.rel
-	Lylat_Cruise.tlst
-	SFX / GFX: 0x0058 / 0x0044
-	MemoryAllocation: 0x334000 (3358720 bytes)
-	Flags: DualLoad, DualShuffle
-
-################
-Lylat_Cruise_L.param
-
-	STGLYLATCRUISE_L_METEO.pac
-	st_final.rel
-	Lylat_Cruise.tlst
-	SFX / GFX: 0x0058 / 0x0044
-
-################
-Lylat_Cruise_ML_00.param
-
-	[Substages / DualLoad]
-	- STGLYLATCRUISE.pac
-	- STGSTARFOX_ASTEROID.pac
-	- STGSTARFOX_BATTLESHIP.pac
-	- STGSTARFOX_CORNERIA.pac
-	- STGSTARFOX_SPACE.pac
-
-	st_starfox.rel
-	Lylat_Cruise.tlst
-	SFX / GFX: 0x0058 / 0x0044
-	MemoryAllocation: 0x334000 (3358720 bytes)
-	Flags: DualLoad, DualShuffle
-
-################
-Lylat_Cruise_R.param
-
-	STGLYLATCRUISE_R_FD_SPACE.pac
-	st_final.rel
-	Lylat_Cruise.tlst
-
-################
-Lylat_Cruise_Z.param
-
-	STGLYLATCRUISE_Z_FLAT.pac
-	st_palutena.rel
-	Lylat_Cruise.tlst
-	Flags: SlowStart
-
-################
 Mario_Circuit.param
 
 	STGMARIOCIRCUIT.pac
@@ -1301,7 +1200,7 @@ Metal_Cavern.param
 	- STGMETALCAVERN_00.pac
 
 	st_final_substage.rel
-	Metal_Cavern.tlst
+	Metal_Cavern_Big.tlst
 
 ################
 Metal_Cavern_L.param
@@ -1530,10 +1429,40 @@ Peach_Castle_Z.param
 	SFX / GFX: 0x0060 / 0x004E
 
 ################
+Phendrana.param
+
+	STGPHENDRANA.pac
+	st_phendrana.rel
+	Phendrana.tlst
+	SFX / GFX: 0x0053 / 0x0032
+
+################
+Phendrana_L.param
+
+	STGPHENDRANA_L_SKYSANCTUARY.pac
+	st_final.rel
+	Sky_Sanctuary.tlst
+
+################
+Phendrana_R.param
+
+	STGPHENDRANA_R_MEADOW.pac
+	st_final.rel
+	Hyrule_Castle.tlst
+	SFX / GFX: 0x0056 / 0x0032
+
+################
+Phendrana_Z.param
+
+	STGPHENDRANA_Z_COLONY.pac
+	st_final.rel
+	Ceres_Space_Colony.tlst
+
+################
 PictoChat.param
 
-	STGPICTOCHAT.pac
-	st_pictochat.rel
+	STGPICTOCHAT_Z_MEDLEY.pac
+	st_battle.rel
 	PictoChat.tlst
 	SFX / GFX: 0x0067 / 0x0032
 
@@ -1557,8 +1486,8 @@ PictoChat_ML_00.param
 ################
 PictoChat_R.param
 
-	STGPICTOCHAT_R_TOT_PICTOCHAT.pac
-	st_pictsimple.rel
+	STGPICTOCHAT.pac
+	st_pictochat.rel
 	PictoChat.tlst
 	SFX / GFX: 0x0067 / 0x0032
 
@@ -1602,10 +1531,9 @@ Pirate_Ship_Z.param
 ################
 Planet_Zebes.param
 
-	STGPLANETZEBES.pac
-	st_planetzebes64.rel
-	Planet_Zebes.tlst
-	SFX / GFX: 0x006B / 0x0063
+	STGCRATERIA.pac
+	st_final.rel
+	Crateria.tlst
 
 ################
 Planet_Zebes_L.param
@@ -1863,16 +1791,16 @@ Rumble_Falls_Z.param
 ################
 Saffron_City.param
 
-	STGSAFFRONCITY.pac
-	st_battle.rel
+	STGSAFFRONCITY_ONPM_NIGHT.pac
+	st_final.rel
 	Saffron_City.tlst
 
 ################
 Saffron_City_L.param
 
-	STGSAFFRONCITY_L_MAGNETTRAIN.pac
-	st_magnettrain.rel
-	Magnet_Train.tlst
+	STGSAFFRONCITY_ONPM_L_CYCLE.pac
+	st_final.rel
+	Saffron_City.tlst
 
 ################
 Saffron_City_MR_00.param
@@ -1884,16 +1812,16 @@ Saffron_City_MR_00.param
 ################
 Saffron_City_R.param
 
-	STGSAFFRONCITY_R_TOT_SAFFRON.pac
+	STGSAFFRONCITY_ONPM_R_DAY.pac
 	st_final.rel
 	Saffron_City.tlst
 
 ################
 Saffron_City_Z.param
 
-	STGSAFFRONCITY_Z_PS2_RADIANT.pac
-	st_final.rel
-	Radiant_Stadium.tlst
+	STGSAFFRONCITY_Z_HC.pac
+	st_greenhill_act2.rel
+	Hyrule_Castle.tlst
 
 ################
 Shadow_Moses.param
@@ -1930,41 +1858,11 @@ Shadow_Moses_Z.param
 	Shadow_Moses_Island.tlst
 
 ################
-Skyworld.param
-
-	STGSKYWORLD.pac
-	st_final.rel
-	Skyworld.tlst
-
-################
-Skyworld_L.param
-
-	STGSKYWORLD_L_BRAWL.pac
-	st_palutena.rel
-	Skyworld_Brawl.tlst
-	SFX / GFX: 0x0061 / 0x004F
-
-################
-Skyworld_R.param
-
-	STGSKYWORLD_R_BF_SKYWORLD.pac
-	st_battle_noshadowrotate.rel
-	Skyworld.tlst
-
-################
-Skyworld_Z.param
-
-	STGSKYWORLD_Z_SW_UNDERWORLD.pac
-	st_palutena.rel
-	Skyworld.tlst
-	SFX / GFX: 0x0061 / 0x004F
-
-################
 Sky_Sanctuary.param
 
 	STGSKYSANCTUARY.pac
 	st_final.rel
-	Sky_Sanctuary.tlst
+	Green_Hill_Zone.tlst
 
 ################
 Sky_Sanctuary_L.param
@@ -2153,9 +2051,9 @@ Staff_Roll.param
 ################
 Subspace.param
 
-	STGSUBSPACE.pac
-	st_battle_noshadowrotate.rel
-	Subspace.tlst
+	STGTINYFD.pac
+	st_final.rel
+	Final_Destination.tlst
 
 ################
 Subspace_L.param
@@ -2167,7 +2065,7 @@ Subspace_L.param
 ################
 Subspace_R.param
 
-	STGSUBSPACE_R_BF_STAIRS.pac
+	STGSUBSPACE.pac
 	st_battle_noshadowrotate.rel
 	Subspace.tlst
 
@@ -2340,7 +2238,7 @@ Venus_Lighthouse_Z.param
 WarioWare.param
 
 	STGWARIOWARE.pac
-	st_wariowareturbo.rel
+	st_madein_anticamp.rel
 	WarioWare.tlst
 	SFX / GFX: 0x005F / 0x004D
 
@@ -2379,9 +2277,10 @@ WarioWare_ML_02.param
 ################
 WarioWare_R.param
 
-	STGWARIOWARE_R_WL_ASHLEY.pac
-	st_final.rel
+	STGWARIOWARE_R_ASHLEY.pac
+	st_madein_anticamp.rel
 	WarioWare.tlst
+	SFX / GFX: 0x005F / 0x004D
 
 ################
 WarioWare_Z.param

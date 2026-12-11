@@ -436,97 +436,6 @@ Candy_Constellation.tlst - 2 tracks
 	Song delay: -1
 
 ################
-Castle_Siege.tlst - 19 tracks
-
-	Theme of Fire Emblem
-	J02.brstm (0x2783)
-	Frequency: 40
-
-	With Mila's Divine Protection
-	J04.brstm (0x2785)
-	Frequency: 40
-
-	Attack
-	J08.brstm (0x2789)
-	Frequency: 40
-	Song delay: 138
-
-	Preparing to Advance
-	J06.brstm (0x2787)
-	Frequency: 40
-
-	Winning Road - Roy's Hope
-	J07.brstm (0x2788)
-	Frequency: 40
-
-	Ike's Theme
-	J13.brstm (0x278E)
-	Frequency: 40
-
-	Together We Ride / Theme of Fire Emblem
-	W17.brstm (0x280F)
-	Frequency: 40
-	Song delay: 108
-
-	Companions
-	Fire Emblem/Companions.brstm
-	Volume: 50
-	Frequency: 40
-
-	Comrades
-	Fire Emblem/Comrades.brstm
-	Volume: 50
-	Frequency: 40
-
-	Determination
-	Fire Emblem/Determination.brstm
-	Volume: 60
-	Frequency: 40
-
-	Conquest - Ablaze
-	Fire Emblem/Conquest ~ Ablaze.brstm
-	Volume: 70
-	Frequency: 40
-
-	The Devoted / Against the Black Knight
-	Fire Emblem/The Devoted-Black Knight.brstm
-	Volume: 55
-	Frequency: 40
-
-	Wheeling Corby
-	Fire Emblem/Wheeling Corby.brstm
-	Volume: 85
-	Frequency: 40
-
-	Battling Marth
-	Fire Emblem/Battling Marth (FEF).brstm
-	Volume: 65
-	Frequency: 40
-
-	The Chosen Ones
-	Fire Emblem/The Chosen Ones.brstm
-	Volume: 105
-	Frequency: 40
-
-	Crimean Army Sortie
-	J10.brstm (0x278B)
-	Frequency: 40
-
-	Victory is Near
-	J12.brstm (0x278D)
-	Frequency: 40
-	Song delay: -1
-
-	Against the Black Knight
-	J09.brstm (0x278A)
-	Frequency: 40
-	Song delay: 114
-
-	Shadow Dragon Medley
-	J03.brstm (0x2784)
-	Frequency: 40
-
-################
 Castle_Siege_Brawl.tlst - 13 tracks
 
 	Theme of Fire Emblem
@@ -2447,116 +2356,6 @@ Luigis_Mansion.tlst - 11 tracks
 	Frequency: 40
 
 ################
-Lylat_Cruise.tlst - 15 tracks
-
-	Space Armada
-	G10.brstm (0x276C)
-	Frequency: 40
-	Song delay: 88
-
-	Corneria (Star Fox)
-	G02.brstm (0x2764)
-	Frequency: 40
-
-	Main Theme (Star Fox)
-	G01.brstm (0x2763)
-	Frequency: 40
-	Song delay: 72
-
-	Main Theme (Star Fox 64)
-	G03.brstm (0x2765)
-	Frequency: 40
-
-	Star Wolf
-	G05.brstm (0x2767)
-	Frequency: 40
-
-	Star Wolf (Star Fox Assault)
-	G09.brstm (0x276B)
-	Frequency: 40
-
-	Space Battleground
-	G07.brstm (0x2769)
-	Frequency: 40
-
-	Break Through The Ice
-	G08.brstm (0x276A)
-	Frequency: 40
-
-	Frontier Serenade
-	Star Fox/Frontier Serenade.brstm
-	Volume: 80
-	Frequency: 40
-
-	Reunion
-	Star Fox/Reunion.brstm
-	Volume: 80
-	Frequency: 40
-
-	Macbeth
-	Star Fox/MacBeth.brstm
-	Volume: 70
-	Frequency: 40
-
-	Venom Boss (Star Fox)
-	Star Fox/Venom Boss.brstm
-	Volume: 80
-	Frequency: 40
-
-	Eladard
-	Star Fox/Eladard.brstm
-	Volume: 60
-	Frequency: 40
-
-	Corneria (Star Fox Zero)
-	Star Fox/Corneria [Zero].brstm
-	Volume: 65
-	Frequency: 40
-
-	Tunnel Scene (X)
-	Q12.brstm (0x27CE)
-	Frequency: 40
-	Song delay: -1
-
-################
-Magnet_Train.tlst - 7 tracks
-
-	Saffron City
-	Pokemon/Saffron City.brstm
-	Volume: 70
-	Frequency: 40
-
-	Violet City
-	Pokemon/Violet City.brstm
-	Volume: 100
-	Frequency: 40
-
-	Sootopolis City
-	Pokemon/Sootopolis City (ORAS).brstm
-	Volume: 65
-	Frequency: 40
-
-	Driftveil City
-	Pokemon/Driftveil City.brstm
-	Volume: 75
-	Frequency: 40
-
-	Bike Theme
-	Pokemon/Bike Theme [DP].brstm
-	Volume: 70
-	Frequency: 40
-
-	Battle! Lorekeeper Zinnia
-	Pokemon/Battle! Lorekeeper Zinnia.brstm
-	Volume: 60
-	Frequency: 40
-
-	Battle! Colress
-	Pokemon/Battle! Colress.brstm
-	Volume: 85
-	Frequency: 40
-
-################
 Mario_Bros.tlst - 5 tracks
 
 	Mario Bros.
@@ -2645,7 +2444,7 @@ Mario_Paint.tlst - 1 track
 	Frequency: 40
 
 ################
-Menu.tlst - 21 tracks
+Menu.tlst - 22 tracks
 
 	3DS Internet Settings
 	CO/Menu/3DS Internet Settings.brstm
@@ -2690,6 +2489,11 @@ Menu.tlst - 21 tracks
 	Epoch (Cobalt Core)
 	CO/Menu/Epoch (Cobalt Core).brstm
 	Volume: 85
+	Frequency: 40
+
+	Fear the Reaper (Batman Rise of Sin Tzu)
+	CO/menu/Fear the Reaper (Batman Rise of Sin Tzu).brstm
+	Volume: 100
 	Frequency: 40
 
 	Home - We're Finally Landing
@@ -2749,7 +2553,7 @@ Menu.tlst - 21 tracks
 
 	Title (Nubby's Number Factory)
 	CO/Menu/Title (Nubby's Number Factory).brstm
-	Volume: 120
+	Volume: 115
 	Frequency: 40
 
 ################
@@ -2831,6 +2635,14 @@ Metal_Cavern_64.tlst - 1 track
 	Volume: 80
 	Frequency: 40
 	Song delay: -1
+
+################
+Metal_Cavern_Big.tlst - 1 track
+
+	 
+	CO/weezer.brstm
+	Volume: 90
+	Frequency: 40
 
 ################
 Minecart_Madness.tlst - 6 tracks
@@ -3788,39 +3600,6 @@ Pumpkin_Hill.tlst - 1 track
 	Frequency: 40
 
 ################
-Radiant_Stadium.tlst - 6 tracks
-
-	Battle! Champion Diantha
-	Pokemon/Battle! Champion Diantha.brstm
-	Volume: 105
-	Frequency: 80
-
-	Battle! Champion Blue
-	Pokemon/Battle! Champion Blue (Origins).brstm
-	Volume: 55
-	Frequency: 40
-
-	Victory Road (Pokémon Ruby & Sapphire)
-	H06.brstm (0x2773)
-	Frequency: 40
-	Song delay: 84
-
-	Battle! Lorekeeper Zinnia
-	Pokemon/Battle! Lorekeeper Zinnia.brstm
-	Volume: 60
-	Frequency: 40
-
-	Decisive Battle! N
-	Pokemon/Decisive Battle! N.brstm
-	Volume: 65
-	Frequency: 40
-
-	Vs Legendary Pokémon (Black & White)
-	Pokemon/Vs Legendary Pokemon [BW].brstm
-	Volume: 65
-	Frequency: 40
-
-################
 Radical_Highway.tlst - 10 tracks
 
 	Right There, Ride On
@@ -4480,53 +4259,6 @@ Skyloft.tlst - 4 tracks
 	Frequency: 40
 
 ################
-Skyworld.tlst - 5 tracks
-
-	Skyworld
-	P03.brstm (0x27C1)
-	Frequency: 40
-	Song delay: 138
-
-	Underworld
-	P01.brstm (0x27BF)
-	Frequency: 40
-
-	Underworld (Uprising ver.)
-	Kid Icarus/Underworld (KIU).brstm
-	Volume: 80
-	Frequency: 40
-
-	In the Space-Pirate Ship
-	Kid Icarus/In the Space-Pirate Ship.brstm
-	Volume: 80
-	Frequency: 40
-
-	Koopa Road
-	Super Mario/Koopa Road.brstm
-	Volume: 80
-	Frequency: 40
-
-################
-Skyworld_Brawl.tlst - 4 tracks
-
-	Skyworld
-	P03.brstm (0x27C1)
-	Frequency: 40
-	Song delay: 138
-
-	Underworld
-	P01.brstm (0x27BF)
-	Frequency: 40
-
-	Title (Kid Icarus)
-	P02.brstm (0x27C0)
-	Frequency: 10
-
-	Kid Icarus Original Medley
-	P04.brstm (0x27C2)
-	Frequency: 5
-
-################
 Sky_Sanctuary.tlst - 13 tracks
 
 	Sky Sanctuary
@@ -4885,31 +4617,6 @@ Temple_of_Time.tlst - 9 tracks
 	CO/tot/The Devoted (Fire Emblem Radiant Dawn).brstm
 	Volume: 70
 	Frequency: 40
-
-################
-Tower_of_Guidance.tlst - 4 tracks
-
-	Spread Justice - Fight with Veld
-	Fire Emblem/Spread Justice.brstm
-	Volume: 80
-	[PINCH MODE TRACK: 1800 frames]
-	Fire Emblem/Spread Justice_b.brstm
-	Frequency: 40
-
-	Verdane Army
-	Fire Emblem/Verdane Army.brstm
-	Volume: 80
-	Frequency: 40
-
-	In the Name of Bern
-	Fire Emblem/In the Name of Bern.brstm
-	Volume: 100
-	Frequency: 40
-
-	Power-Hungry Fool
-	J11.brstm (0x278C)
-	Frequency: 40
-	Song delay: -1
 
 ################
 Training_Room.tlst - 7 tracks
